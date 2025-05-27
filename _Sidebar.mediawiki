@@ -1,7 +1,4 @@
-__TOC__
-
-
-# My menu
+# Map
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
